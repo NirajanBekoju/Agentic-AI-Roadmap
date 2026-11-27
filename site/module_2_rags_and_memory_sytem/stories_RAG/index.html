@@ -23,7 +23,7 @@
     
     
       
-        <title>Story Book RAG - Agentic AI Course Notes</title>
+        <title>Local Agentic PDF RAG Assistant — Architecture - Agentic AI Course Notes</title>
       
     
     
@@ -63,6 +63,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#local-agentic-pdf-rag-assistant-architecture" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -95,7 +100,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Story Book RAG
+              Local Agentic PDF RAG Assistant — Architecture
             
           </span>
         </div>
@@ -988,6 +993,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Local Agentic PDF RAG Assistant — Architecture
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -996,7 +1021,7 @@
   <span class="md-ellipsis">
     
   
-    Story Book RAG
+    Local Agentic PDF RAG Assistant — Architecture
   
 
     
@@ -1005,6 +1030,108 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#whole-project-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Whole Project Architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Whole Project Architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#end-to-end-architecture-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        End-to-End Architecture Diagram
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#story-aware-pdf-loader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Story-Aware PDF Loader ()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#story-isolated-chunker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Story-Isolated Chunker ()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-the-tool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating the Tool
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-core-agent-logic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Core Agent Logic ()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-traffic-controller" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Traffic Controller ()
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1043,6 +1170,99 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#whole-project-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Whole Project Architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Whole Project Architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#end-to-end-architecture-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        End-to-End Architecture Diagram
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#story-aware-pdf-loader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Story-Aware PDF Loader ()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#story-isolated-chunker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Story-Isolated Chunker ()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-the-tool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating the Tool
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-core-agent-logic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Core Agent Logic ()
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-traffic-controller" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Traffic Controller ()
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1058,8 +1278,6 @@
                   
 
 
-
-  <h1>Story Book RAG</h1>
 
 <script>
 (function (global, factory) {
@@ -1782,7 +2000,46 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 </style>
 <!-- End of mermaid configuration --><div class="jupyter-wrapper">
 <div class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
-<div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c1cc970c">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h1 id="local-agentic-pdf-rag-assistant-architecture">Local Agentic PDF RAG Assistant — Architecture<a class="anchor-link" href="#local-agentic-pdf-rag-assistant-architecture">¶</a></h1><p>This project implements a fully local, agentic <strong>Retrieval-Augmented Generation (RAG)</strong> assistant for querying a children's short-story PDF (<code>short-stories-for-children.pdf</code>). It uses <strong>PyPDFLoader</strong> for custom Table-of-Contents-validated parsing, <strong>Ollama</strong> (<code>nomic-embed-text</code> and <code>qwen3.5:9b</code>) for local embeddings and LLM inference, <strong>ChromaDB</strong> for persistent vector storage with Maximal Marginal Relevance (MMR) retrieval, and <strong>LangGraph</strong> to orchestrate an interactive, multi-turn tool-calling loop.</p>
+<hr/>
+<h2 id="whole-project-architecture">Whole Project Architecture<a class="anchor-link" href="#whole-project-architecture">¶</a></h2><p>The system is split into two primary phases:</p>
+<ol>
+<li><strong>Offline Ingestion &amp; Indexing Pipeline:</strong> Parses the PDF into individual story documents, splits each story into overlapping chunks with rich metadata, embeds them locally, and persists them in ChromaDB (skipped automatically on subsequent runs if the collection is already populated).</li>
+<li><strong>Online Agentic RAG Loop:</strong> Runs a compiled LangGraph state machine that accepts user questions via CLI, forces the local LLM to invoke the <code>retrieve</code> tool before answering, and loops continuously until the user types <code>exit</code> or <code>quit</code>.</li>
+</ol>
+<h3 id="end-to-end-architecture-diagram">End-to-End Architecture Diagram<a class="anchor-link" href="#end-to-end-architecture-diagram">¶</a></h3><div class="jp-Mermaid"><pre class="mermaid">
+flowchart TB
+    subgraph Offline["1. Offline Ingestion &amp; Indexing Pipeline"]
+        PDF["short-stories-for-children.pdf"] --&gt; Loader["load_stories()<br/>TOC-validated story parser"]
+        Loader --&gt; Stories["List[Document]<br/>(1 Document per story + metadata)"]
+        Stories --&gt; Chunker["chunk_stories()<br/>RecursiveCharacterTextSplitter<br/>(2000 chars, 200 overlap)"]
+        Chunker --&gt; Chunks["Chunks + Stable IDs<br/>('search_document: Title...')"]
+        Chunks --&gt; Embed["OllamaEmbeddings<br/>(nomic-embed-text)"]
+        Embed --&gt; Chroma[("ChromaDB<br/>./chroma_db_v2<br/>collection: story_books_v3")]
+    end
+
+    subgraph Online["2. Online Agentic RAG Loop (LangGraph)"]
+        Start((Start)) --&gt; Agent["rag_agent Node"]
+        Agent --&gt; Router{"should_continue()<br/>Conditional Edge"}
+        Router -- "done == True" --&gt; EndNode((END))
+        Router -- "has tool_calls" --&gt; ToolNode["ToolNode<br/>(retrieve tool)"]
+        Router -- "final answer" --&gt; Agent
+        ToolNode --&gt; Retriever["MMR Retriever<br/>(k=3, fetch_k=20)"]
+        Retriever &lt;--&gt; Chroma
+        ToolNode -- "ToolMessage (formatted context)" --&gt; Agent
+        Agent &lt;--&gt; LLM["ChatOllama<br/>(qwen3.5:9b, ctx=8192)"]
+    end
+</pre></div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
 <div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6676dc91">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -1924,6 +2181,37 @@ def norm(line):
     return " ".join(line.split())</div>
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5912b38f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="story-aware-pdf-loader-id-fba9eb22">Story-Aware PDF Loader (<code>id: fba9eb22</code>)<a class="anchor-link" href="#story-aware-pdf-loader-id-fba9eb22">¶</a></h3><p>Defines <code>load_stories(path)</code>, which parses the PDF into one LangChain <code>Document</code> per complete story rather than one per page:</p>
+<ul>
+<li><strong>TOC Extraction:</strong> Scans pages 2–4 (<code>pages[1:4]</code>) using regex to extract valid story titles while ignoring <code>LEVEL</code> section headers.</li>
+<li><strong>Body Parsing:</strong> Walks pages 5 onward (<code>pages[4:]</code>), strips running headers/page numbers, tracks the current reading <code>LEVEL</code>, starts a new story whenever a normalized line matches a TOC title, and accumulates body lines across page breaks.</li>
+<li><strong>Validation:</strong> Raises a <code>ValueError</code> if any TOC title was not found in the body.</li>
+<li><strong>Metadata Assembly:</strong> Attaches scalar metadata (<code>source</code>, <code>story_id</code>, <code>title</code>, <code>level</code>, <code>audience</code>, <code>page_start</code>, <code>page_end</code>, <code>word_count</code>, and optional <code>moral</code>) compatible with ChromaDB filtering.</li>
+</ul>
+<div class="jp-Mermaid"><pre class="mermaid">
+flowchart TD
+    PDF["PyPDFLoader(path).load()"] --&gt; TOC["Scan pages 2-4<br/>Extract TOC titles set"]
+    PDF --&gt; Body["Walk pages 5+ line-by-line<br/>Strip running headers"]
+    TOC --&gt; Match{"Line in titles?"}
+    Body --&gt; Match
+    Match -- "LEVEL X:" --&gt; SetLvl["Update current level"]
+    Match -- "Yes" --&gt; NewStory["Start new story dict"]
+    Match -- "No (body text)" --&gt; Append["Append line &amp; update page_end"]
+    NewStory --&gt; Validate["Validate all TOC titles found"]
+    Append --&gt; Validate
+    Validate -- "Missing titles" --&gt; Err["Raise ValueError"]
+    Validate -- "All found" --&gt; Docs["Build List[Document]<br/>with scalar metadata + moral"]
+</pre></div>
 </div>
 </div>
 </div>
@@ -2077,6 +2365,17 @@ def norm(line):
     return docs</div>
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=55eee3e8">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="story-isolated-chunker-id-8c02d417">Story-Isolated Chunker (<code>id: 8c02d417</code>)<a class="anchor-link" href="#story-isolated-chunker-id-8c02d417">¶</a></h3><p>Defines <code>chunk_stories(stories)</code>, which splits each story independently using <code>RecursiveCharacterTextSplitter(chunk_size=2000, chunk_overlap=200)</code> so chunks never mix two different stories. Each chunk inherits its parent story's metadata plus <code>chunk_index</code> and <code>chunk_count</code>, prepends the <code>nomic-embed-text</code> task prefix (<code>search_document: &lt;Title&gt;\n</code>), and receives a deterministic ID (<code>story-XX-chunk-YY</code>).</p>
 </div>
 </div>
 </div>
@@ -2320,6 +2619,17 @@ retriever = get_retriever(vector_store, k = 3)</div>
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a22c7588">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="creating-the-retrieve-tool">Creating the <code>retrieve</code> Tool<a class="anchor-link" href="#creating-the-retrieve-tool">¶</a></h3><p>This cell wraps your retriever inside a <code>@tool</code> function so the LLM can call it on its own. When the LLM passes a search query, this function fetches the matching chunks and formats them into a clean, readable block showing the story's title, reading level, audience, page numbers, chunk part (e.g., <code>Part: 1 of 2</code>), moral (if present), and the actual text, separated by <code>---</code>. If nothing matches, it returns <code>"No matching stories found"</code>.</p>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs">
 <div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=aeef5797">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -2530,6 +2840,22 @@ RULES:
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e6729e57">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="the-core-agent-logic-rag_agent">The Core Agent Logic (<code>rag_agent</code>)<a class="anchor-link" href="#the-core-agent-logic-rag_agent">¶</a></h3><p>This cell defines the main "brain" node of your graph, which handles two situations every time it runs:</p>
+<ul>
+<li><strong>If a tool just finished running:</strong> The last message in memory is a <code>ToolMessage</code> containing the retrieved story chunks. The agent skips asking the user for input and sends the whole history straight to the LLM so it can write the final answer.</li>
+<li><strong>Otherwise (new turn):</strong> It prompts you in the terminal for a question. If you type <code>exit</code> or <code>quit</code>, it sets <code>done = True</code> to stop the app. Otherwise, it wraps your question as a <code>HumanMessage</code> and sends it to the LLM.</li>
+</ul>
+<p>Finally, it prints either the tool call being made or the AI's final answer (in cyan text) and returns the new messages to be saved in state.</p>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs">
 <div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=1005f58a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -2604,6 +2930,22 @@ RULES:
     return {"messages": new_messages + [response]}</div>
 </div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3aeb66d7">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="the-traffic-controller-should_continue">The Traffic Controller (<code>should_continue</code>)<a class="anchor-link" href="#the-traffic-controller-should_continue">¶</a></h3><p>This cell defines the decision function that runs right after <code>rag_agent</code> finishes. It looks at the current state and decides where the graph should go next:</p>
+<ul>
+<li>If <code>done</code> is <code>True</code>, it returns <code>"end"</code> to shut down the app.</li>
+<li>If the LLM asked to run a tool (<code>tool_calls</code> is present), it returns <code>"tools"</code> to execute the search.</li>
+<li>If the LLM just gave a normal final answer, it returns <code>"agent"</code> to loop back and wait for your next question.</li>
+</ul>
 </div>
 </div>
 </div>
