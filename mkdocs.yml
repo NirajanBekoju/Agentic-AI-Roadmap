@@ -40,4 +40,7 @@ nav:
       - Extract: module_1_LLM_and_Prompt_Engineering_Foundations/extract.ipynb
       - Prompt Generator: module_1_LLM_and_Prompt_Engineering_Foundations/Projects/prompt_generator/prompt_generator.ipynb
       - Question Answer Generator: module_1_LLM_and_Prompt_Engineering_Foundations/Projects/question_answer_generator/pipeline.ipynb
+  - Module 02 - RAG & Memory Systems:
+    - Projects:
+      - Story Book RAG: module_2_rags_and_memory_sytem/stories_RAG.ipynb
   # Add new modules here as you go
