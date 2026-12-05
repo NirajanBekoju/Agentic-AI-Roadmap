@@ -42,7 +42,7 @@ nav:
       - Question Answer Generator: module_1_LLM_and_Prompt_Engineering_Foundations/Projects/question_answer_generator/pipeline.ipynb
   - Module 02 - RAG & Memory Systems:
     - Vector Embedding: module_2_rags_and_memory_sytem/02_01_vector_embeddings.ipynb 
-    - Chunking Strategy: module_2_rags_and_memory_sytem/02_02_chunking_semantic_vs_recursive.ipynb
+    - Chunking Strategy: module_2_rags_and_memory_sytem/02_021_chunking_strategy.ipynb
     - Projects:
       - Story Book RAG: module_2_rags_and_memory_sytem/stories_RAG.ipynb
 
