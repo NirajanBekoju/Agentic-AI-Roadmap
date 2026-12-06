@@ -43,6 +43,7 @@ nav:
   - Module 02 - RAG & Memory Systems:
     - Vector Embedding: module_2_rags_and_memory_sytem/02_01_vector_embeddings.ipynb 
     - Chunking Strategy: module_2_rags_and_memory_sytem/02_021_chunking_strategy.ipynb
+    - Retrieval: module_2_rags_and_memory_sytem/02_022_retrieval.ipynb
     - Projects:
       - Story Book RAG: module_2_rags_and_memory_sytem/stories_RAG.ipynb
 
