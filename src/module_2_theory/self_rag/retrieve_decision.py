@@ -26,7 +26,9 @@ User question: {query}
 
 ANSWER_PROMPT = """\
 Answer the question using only the supplied context.
-If the context is insufficient, say that it does not contain enough evidence.
+If the context is insufficient, say that it does not contain enough evidence. 
+
+Make sure you cite the source of the paper extracting the source from the given context.
 
 Context:
 {context}
@@ -145,6 +147,7 @@ class Generator:
         """Fill the prompt template with context and query."""
         if not query or not query.strip():
             raise ValueError("query must not be empty")
+        # print(self.format_context(docs))
         return self.prompt.format(context=self.format_context(docs), query=query.strip())
 
     def generate(self, query: str, docs: list[dict] | None):
@@ -158,24 +161,25 @@ class Generator:
 
 if __name__ == '__main__':
     retrieval_router = RetrievalRouter(llm, prompt = RETRIEVAL_ROUTE_PROMPT)
-    for question in (
-        "What is the conclusion?",
-        "Explain transformers and language translation.",
-        "Hello, how are you?",
-        "What is 7 + 5?",
-    ):
-        retrieval_decision = retrieval_router.decide(query = question)
-        if retrieval_decision.decision == "RETRIEVE":
-            retrieval_vector_search = RetrievalVectorSearch(embeddings=embeddings, client = client, collection_name = COLLECTION_NAME, prefetch_limit = 30)
-            retrieved_docs = retrieval_vector_search.search(query=question, limit=4)
-            # print(retrieved_docs, "\n")
-            generator = Generator(llm, prompt=ANSWER_PROMPT, retrieval_decision=retrieval_decision.decision)
-            generator_response = generator.generate(question, retrieved_docs)
-            print(generator_response, "\n")
-        elif retrieval_decision.decision == "NO_RETRIEVE":
-            generator = Generator(llm, prompt = DIRECT_PROMPT, retrieval_decision=retrieval_decision.decision)
-            generator_response = generator.generate(query=question, docs=None)
-            print(generator_response, "\n")
+    question = "explain Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation"
+
+    retrieval_decision = retrieval_router.decide(query = question)
+    if retrieval_decision.decision == "RETRIEVE":
+        retrieval_vector_search = RetrievalVectorSearch(embeddings=embeddings, client = client, collection_name = COLLECTION_NAME, prefetch_limit = 30)
+        retrieved_docs = retrieval_vector_search.search(query=question, limit=4)
+        print("-"*50, "\n")
+        for doc in retrieved_docs:
+            print(doc)
+        print("-"*50, "\n")
+        generator = Generator(llm, prompt=ANSWER_PROMPT, retrieval_decision=retrieval_decision.decision)
+        generator_response = generator.generate(question, retrieved_docs)
+        print("="*50)
+        print(generator_response, "\n")
+        print("="*50)
+    elif retrieval_decision.decision == "NO_RETRIEVE":
+        generator = Generator(llm, prompt = DIRECT_PROMPT, retrieval_decision=retrieval_decision.decision)
+        generator_response = generator.generate(query=question, docs=None)
+        print(generator_response, "\n")
 
 
 
