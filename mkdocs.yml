@@ -46,5 +46,7 @@ nav:
     - Retrieval: module_2_rags_and_memory_sytem/02_022_retrieval.ipynb
     - Projects:
       - Story Book RAG: module_2_rags_and_memory_sytem/stories_RAG.ipynb
+  - Module 03 - Tool Use and Single-Agent Loops:
+    - Tool-Use and Single-Agent Loops: module_3_tools_use_single_agent_loops/01_basic_langgraph_agent.ipynb
 
   # Add new modules here as you go
