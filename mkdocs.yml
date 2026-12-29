@@ -48,5 +48,7 @@ nav:
       - Story Book RAG: module_2_rags_and_memory_sytem/stories_RAG.ipynb
   - Module 03 - Tool Use and Single-Agent Loops:
     - Tool-Use and Single-Agent Loops: module_3_tools_use_single_agent_loops/01_basic_langgraph_agent.ipynb
+    - Web Researcher Tool: module_3_tools_use_single_agent_loops/03_final_web_researcher.ipynb 
+    
 
   # Add new modules here as you go
