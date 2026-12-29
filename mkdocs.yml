@@ -49,6 +49,9 @@ nav:
   - Module 03 - Tool Use and Single-Agent Loops:
     - Tool-Use and Single-Agent Loops: module_3_tools_use_single_agent_loops/01_basic_langgraph_agent.ipynb
     - Web Researcher Tool: module_3_tools_use_single_agent_loops/03_final_web_researcher.ipynb 
+  - Module 04 - Multi-Agent Systems and Orchestration:
+    - 2-agent Debate System (Proposer vs. Critic): module_4_multi_agent_architecture/debate/debate.ipynb 
     
+
 
   # Add new modules here as you go
